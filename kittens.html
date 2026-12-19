@@ -922,7 +922,7 @@
                         }
                         if (kittenVisible && row === kittenRow && col === kittenCol) {
                             const img = playerAge === 'young' ? YOUNG_KITTEN_IMAGE : OLDER_KITTEN_IMAGE;
-                            const sizeStyle = playerAge === 'young' ? 'transform: scale(0.45); transform-origin: bottom center;' : '';
+                            const sizeStyle = playerAge === 'young' ? 'background-size: 45%;' : '';
                             html += `<div class="cat-container" style="z-index: 20;">
                                 <div class="cat-layer" style="background-image: url('${img}'); ${sizeStyle}"></div>
                             </div>`;
